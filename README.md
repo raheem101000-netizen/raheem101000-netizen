@@ -4,8 +4,8 @@ Oslo-based developer and product builder. I design and build TENTEN, a skill-gam
 ## Featured projects
 | Project | What it is | Stack |
 |---|---|---|
-| [TENTEN](https://github.com/raheem101000-netizen/mediaskills) · [live](https://tenten.run) | Platform hub: accounts, wallet and ledger, payouts, creator program, admin panel | Node.js serverless, Neon Postgres, Stripe, Vercel |
-| [Puz Royale](https://github.com/raheem101000-netizen/puz-royale) · [play](https://battle-royale-agnc.onrender.com) | Real-time multiplayer battle royale, server-authoritative | TypeScript, Colyseus, WebSockets, Render |
+| [TENTEN](https://github.com/raheem101000-netizen/tenten-platform) · [live](https://tenten.run) | Platform hub: accounts, wallet and ledger, payouts, creator program, admin panel | Node.js serverless, Neon Postgres, Stripe, Vercel |
+| [Puz Royale](https://github.com/raheem101000-netizen/puz-royale) · [play](https://battle-royale-4ltk.onrender.com) | Browser battle royale: solo vs bots or online rooms | Node.js, Express, Socket.io, HTML5 canvas, Render |
 | [TENTEN Marketplace](https://github.com/raheem101000-netizen/tenten-marketplace) · [live](https://tournament-v3.vercel.app) | Tournament platform with brackets, registration and match chat | React, TypeScript, Express, Drizzle, Neon |
 | [GamaJump](https://github.com/raheem101000-netizen/gamajump) · [live](https://gama-jump-floppy-bird.vercel.app) | Skill game with checkout, anti-cheat and a weekly leaderboard | JavaScript, Vercel functions, Stripe, Postgres |
 
